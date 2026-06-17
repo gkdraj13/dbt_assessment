@@ -65,3 +65,30 @@ You will present your solution in a live screen-sharing session. Be prepared to:
 - Answer follow-up questions about dbt concepts and patterns
 
 Good luck!
+
+
+# dbt Analytics Engineering Assessment - output
+
+## Architecture
+
+Source → Staging → Intermediate → Marts
+
+## Models Created
+
+- 14 Staging Models
+- 1 Intermediate Model
+- 5 Dimension Models
+- 2 Fact Models
+- 1 Snapshot
+
+## Testing
+
+- unique
+- not_null
+- relationships
+
+## Commands
+
+- dbt build
+- dbt docs generate
+- dbt docs serve

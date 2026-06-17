@@ -1,0 +1,42 @@
+version: 2
+
+models:
+
+  - name: dim_account
+
+    columns:
+
+      - name: account_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_user
+
+    columns:
+
+      - name: user_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_opportunity
+
+    columns:
+
+      - name: opportunity_id
+        tests:
+          - unique
+          - not_null
+
+      - name: account_id
+        tests:
+          - relationships:
+              to: ref('dim_account')
+              field: account_id
+
+      - name: user_id
+        tests:
+          - relationships:
+              to: ref('dim_user')
+              field: user_id

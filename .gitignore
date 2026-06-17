@@ -153,3 +153,34 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# dbt generated files
+target/
+logs/
+dbt_packages/
+
+# DuckDB database files
+*.duckdb
+*.wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
